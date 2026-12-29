@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-noto), "Noto Sans", system-ui, sans-serif;
+  --font-titulo: var(--font-maven), "Maven Pro", sans-serif;
+
+  --color-roxo: #6515dd;
+  --color-roxo-claro: #efe6fd;
+  --color-receita: #4caf50;
+  --color-despesa: #f44336;
+  --color-azul: #2962ff;
+  --color-azul-icone: #4a90e2;
+  --color-cartao: #00796b;
+  --color-cartao-claro: #009688;
+  --color-fundo: var(--fundo);
+  --color-superficie: var(--superficie);
+  --color-texto: var(--texto);
+  --color-suave: var(--suave);
+  --color-linha: var(--linha);
+  --color-cabecalho: var(--cabecalho);
+}
+
+:root {
+  --fundo: #edf3fb;
+  --superficie: #ffffff;
+  --texto: rgba(0, 0, 0, 0.87);
+  --suave: #6b6b6b;
+  --linha: #e6e6e6;
+  --cabecalho: #f5f5f5;
+}
+
+.dark {
+  --fundo: #121212;
+  --superficie: #1e1e1e;
+  --texto: rgba(255, 255, 255, 0.9);
+  --suave: #a0a0a0;
+  --linha: #333333;
+  --cabecalho: #262626;
+}
+
+html,
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+.font-titulo {
+  font-family: var(--font-titulo);
+}
+
+/* sombra dos cards igual ao Material elevation 1 */
+.sombra {
+  box-shadow:
+    rgba(0, 0, 0, 0.2) 0px 2px 1px -1px,
+    rgba(0, 0, 0, 0.14) 0px 1px 1px 0px,
+    rgba(0, 0, 0, 0.12) 0px 1px 3px 0px;
+}
+.sombra-2 {
+  box-shadow:
+    rgba(0, 0, 0, 0.2) 0px 3px 5px -1px,
+    rgba(0, 0, 0, 0.14) 0px 6px 10px 0px,
+    rgba(0, 0, 0, 0.12) 0px 1px 18px 0px;
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9c9c9;
+  border-radius: 8px;
+}
+
+html { -webkit-tap-highlight-color: transparent; }

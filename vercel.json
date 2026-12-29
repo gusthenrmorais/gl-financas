@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/banco/sincronizar", "schedule": "0 10 * * *" },
+    { "path": "/api/robo/rotina", "schedule": "0 23 * * *" }
+  ]
+}
